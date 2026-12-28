@@ -1,10 +1,12 @@
 # TrustBridge Care Day Centre — client review
 
-[View the website preview](https://trustbridge-day-centre-client-review.akindolani.chatgpt.site)
+[View the website preview on GitHub Pages](https://dayoakindolani.github.io/trustbridge-day-centre-preview/)
+
+[Review the changes and leave feedback](https://github.com/dayoakindolani/trustbridge-day-centre-preview/pull/1)
 
 This is a standalone preview for client feedback. The live TrustBridge WordPress website has not been changed.
 
-Please review the design, wording, photos and contact actions. Changes can be discussed on the review pull request before approval. The page source is on `feature/day-centre-client-preview`; the pull request is left unmerged for review.
+Please review the design, wording, photos and contact actions. Changes can be discussed on the review pull request before approval. The page source is on [feature/day-centre-client-preview](https://github.com/dayoakindolani/trustbridge-day-centre-preview/tree/feature/day-centre-client-preview); the pull request is left unmerged for review.
 
 ## Run locally
 
