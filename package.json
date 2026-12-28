@@ -1,0 +1,14 @@
+{
+  "name": "trustbridge-day-centre-preview",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone client review of the TrustBridge Care Day Centre page",
+  "scripts": {
+    "check": "node tools/check.mjs",
+    "build": "node tools/check.mjs && node tools/build.mjs",
+    "dev": "node tools/serve.mjs",
+    "preview": "node tools/serve.mjs dist"
+  },
+  "engines": { "node": ">=20" }
+}
